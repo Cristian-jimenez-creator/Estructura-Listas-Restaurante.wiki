@@ -1,8 +1,4 @@
-### Interpretacion:
+### Interpretation:
 
-Necesito que tu como un experto en código me ayudes a crear una página de un restaurante Para realizar este taller se debe guiar del
-gráfico de “Diagrama de procesos” en el
-cual se muestra el flujo para una orden en
-un restaurante, sobre este diagrama
-aplique el concepto y manejo de LISTAS.
-El script debe ser realizado en Typescript. El restaurante tiene un proceso de atencion al cliente y es el siguient: 1 El cliente solicita un pedido, luego el mesero recoge el pedido y lo lleva a la cosina al cocinero a que lo prepare y al estar lo sirve la cliente. luego al terminar solicita la cuenta al mesero y este lo lleva a la caja a calcular el total del pedido el total se dara en una boleta la cual tendra lo que se comio y lo que paga en total y esa boleta se la entrega a el cliente y el la paga fin
+I need you, as a coding expert, to help me create a restaurant page. To do this workshop, you should use the "Process Diagram" chart, which shows the flow of an order in a restaurant. Based on this diagram, apply the concept and management of LISTS.
+The script must be done in Typescript. The restaurant has a customer service process and it is as follows: 1. The customer places an order, then the waiter picks up the order and takes it to the kitchen for the chef to prepare, and once it's ready, serves it to the customer. After finishing, the customer asks the waiter for the bill, and the waiter takes it to the register to calculate the total of the order. The total is given on a receipt, which will show what was eaten and the total payment, and the waiter gives this receipt to the customer, who pays it. Done.
